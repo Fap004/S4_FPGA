@@ -1,0 +1,43 @@
+# =========================
+# General temporary / backup files
+# =========================
+*.tmp
+*.log
+*~
+~$*
+*.jou
+*.str
+
+# =========================
+# Vivado / FPGA build artifacts
+# =========================
+atelier.runs/
+atelier.cache/
+atelier.hw/
+atelier.ip_user_files/
+*.dcp
+*.bit
+*.bin
+*.os
+
+# =========================
+# Simulation files
+# =========================
+atelier.sim/
+*.wdb
+*.vcd
+
+# =========================
+# Project files to keep
+# =========================
+atelier.xpr
+*.tcl
+*.xdc
+atelier.srcs/**/*.vhd
+atelier.srcs/**/*.vhdl
+atelier.srcs/**/*.v
+atelier.srcs/**/*.sv
+
+# =========================
+# Git / version control
+!.git*
